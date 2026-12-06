@@ -5,6 +5,7 @@ title: "U.S. 50-State Real Estate License Renewal Burden Index & Reciprocity Dat
 version: "2026.1"
 date-released: "2026-12-05"
 license: CC-BY-4.0
+doi: "10.34740/kaggle/dsv/23602717"
 url: "https://agentrenewal.com/burden-index/"
 repository-code: "https://github.com/agent-renewal/us-real-estate-licensing-dataset"
 authors:

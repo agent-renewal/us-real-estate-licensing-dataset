@@ -3,6 +3,8 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-005EA2.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Jurisdictions: 51](https://img.shields.io/badge/Jurisdictions-50_States_%2B_D.C.-112E51.svg)](https://agentrenewal.com/burden-index/)
 [![Dataset Year: 2026](https://img.shields.io/badge/Data_Year-2026-2E8540.svg)](https://agentrenewal.com/)
+[![DOI](https://img.shields.io/badge/DOI-10.34740%2Fkaggle%2Fdsv%2F23602717-005EA2.svg)](https://doi.org/10.34740/kaggle/dsv/23602717)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Dataset-20BEFF.svg)](https://www.kaggle.com/dsv/23602717)
 
 **Maintained by:** [Agent Renewal Research Desk](https://agentrenewal.com/)  
 **Interactive Explorers:** [2026 Renewal Burden Index](https://agentrenewal.com/burden-index/) · [50-State Reciprocity Checker](https://agentrenewal.com/reciprocity/) · [Renewal Readiness Calculator](https://agentrenewal.com/renewal-checker/) · [Mandatory E&O Insurance Directory](https://agentrenewal.com/real-estate-errors-and-omissions-insurance-by-state/)
@@ -159,7 +161,7 @@ print("\nMandatory E&O insurance states:", df[df["mandatory_eo_insurance"]]["sta
 This dataset is released under the **Creative Commons Attribution 4.0 International License ([CC BY 4.0](LICENSE))**. You are free to share, adapt, visualize, and build commercial or academic projects using these files, provided you give appropriate credit with a link to **Agent Renewal Research Desk (`https://agentrenewal.com/burden-index/`)**.
 
 ### Suggested Citation (APA)
-> Agent Renewal Research Desk. (2026). *U.S. 50-State Real Estate License Renewal Burden Index & Reciprocity Dataset (2026)* [Data set]. Agent Renewal. https://agentrenewal.com/burden-index/
+> Agent Renewal Research Desk. (2026). *U.S. 50-State Real Estate License Renewal Burden Index & Reciprocity Dataset (2026)* [Data set]. Agent Renewal / Kaggle. https://doi.org/10.34740/kaggle/dsv/23602717
 
 ### BibTeX
 ```bibtex
@@ -167,8 +169,9 @@ This dataset is released under the **Creative Commons Attribution 4.0 Internatio
   author       = {{Agent Renewal Research Desk}},
   title        = {{U.S. 50-State Real Estate License Renewal Burden Index \& Reciprocity Dataset (2026)}},
   year         = {2026},
-  publisher    = {Agent Renewal},
+  publisher    = {Agent Renewal / Kaggle},
   version      = {2026.1},
+  doi          = {10.34740/kaggle/dsv/23602717},
   url          = {https://agentrenewal.com/burden-index/}
 }
 ```
