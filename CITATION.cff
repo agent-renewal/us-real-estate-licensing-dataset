@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, journalism, or software, please cite it as below."
+type: dataset
+title: "U.S. 50-State Real Estate License Renewal Burden Index & Reciprocity Dataset (2026)"
+version: "2026.1"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+url: "https://agentrenewal.com/burden-index/"
+repository-code: "https://github.com/agent-renewal/us-real-estate-licensing-dataset"
+authors:
+  - name: "Agent Renewal Research Desk"
+    website: "https://agentrenewal.com"
+    email: "research@agentrenewal.com"
+keywords:
+  - real-estate
+  - occupational-licensing
+  - state-regulation
+  - reciprocity
+  - continuing-education
+  - public-policy
+  - united-states
+abstract: >-
+  Structured 51-jurisdiction (50 U.S. states + Washington, D.C.) statutory dataset
+  documenting 2026 real estate license renewal fees, continuing education hour mandates,
+  cycle frequencies, late penalties, grace periods, mandatory E&O insurance statutes,
+  and interstate license reciprocity agreements.

@@ -1,0 +1,34 @@
+{
+  "title": "U.S. Real Estate License Renewal Burden & Reciprocity (2026)",
+  "id": "YOUR-KAGGLE-USERNAME/us-real-estate-licensing-2026",
+  "subtitle": "50-State + D.C. statutory renewal fees, CE hours, late penalties, E&O mandates & license reciprocity",
+  "description": "Structured 2026 statutory dataset covering all 50 U.S. states and Washington, D.C. (51 jurisdictions) maintained by the Agent Renewal Research Desk (https://agentrenewal.com/).\n\nIncludes:\n1. renewal_burden_index_2026.csv — Composite 0–100 Renewal Burden Index across 6 weighted statutory factors (annualized state fee, annualized CE hours, cycle frequency, grace period, late penalty USD & %), official board names/URLs, and canonical state reference guides.\n2. reciprocity_matrix_2026.csv & reciprocity_matrix_2026.json — Complete interstate license reciprocity & portability matrix (Full, Mutual Recognition, Partial, None), partner state lists, CE cross-credit rules, pre-licensing hours, application/exam fees, and the 14 statutory mandatory E&O insurance states.\n\nInteractive tools & full methodology: https://agentrenewal.com/burden-index/ and https://agentrenewal.com/reciprocity/\n\nLicense: CC BY 4.0 International (attribute to Agent Renewal Research Desk with a link to https://agentrenewal.com/burden-index/).",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "real estate",
+    "business",
+    "government",
+    "law",
+    "united states",
+    "economics"
+  ],
+  "resources": [
+    {
+      "path": "data/renewal_burden_index_2026.csv",
+      "description": "2026 U.S. 50-State + D.C. Real Estate License Renewal Burden Index (51 rows x 20 columns)"
+    },
+    {
+      "path": "data/reciprocity_matrix_2026.csv",
+      "description": "2026 U.S. 50-State + D.C. Real Estate License Reciprocity & Mandatory E&O Matrix (CSV)"
+    },
+    {
+      "path": "data/reciprocity_matrix_2026.json",
+      "description": "2026 U.S. 50-State + D.C. Real Estate License Reciprocity Matrix with structured partner arrays (JSON)"
+    }
+  ]
+}
